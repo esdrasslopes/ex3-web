@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gas Station — Fuel Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="station-header">
+            <span class="icon">&#9981;</span>
+            <h1>Calculadora de Combustível</h1>
+            <p class="subtitle">Confira o preço antes de abastecer</p>
+        </header>
+
+        <div class="price-board">
+            <div class="price-card" id="card-gasoline">
+                <span class="fuel-label">Gasolina</span>
+                <span class="fuel-price">R$ 6,69<small>/L</small></span>
+            </div>
+            <div class="price-card" id="card-ethanol">
+                <span class="fuel-label">Etanol</span>
+                <span class="fuel-price">R$ 5,80<small>/L</small></span>
+            </div>
+            <div class="price-card" id="card-diesel">
+                <span class="fuel-label">Diesel</span>
+                <span class="fuel-price">R$ 6,20<small>/L</small></span>
+            </div>
+        </div>
+
+        <form id="fuel-form">
+            <div class="field-group">
+                <label for="fuel-type">Tipo de Combustível</label>
+                <select name="fuel-type" id="fuel-type">
+                    <option value="">Selecione o combustível</option>
+                    <option value="gasoline">Gasolina</option>
+                    <option value="ethanol">Etanol</option>
+                    <option value="diesel">Diesel</option>
+                </select>
+            </div>
+            <div class="field-group">
+                <label for="liters">Quantidade (litros)</label>
+                <input type="number" id="liters" step="0.1" min="0" placeholder="0.00">
+            </div>
+            <div class="result-box">
+                <span class="result-label">Total</span>
+                <span class="result-value" id="result">R$ 0.00</span>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
